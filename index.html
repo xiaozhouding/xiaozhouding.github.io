@@ -40,6 +40,42 @@
             font-size: 0.95em;
         }
 
+        @media screen and (prefers-color-scheme: dark) {
+            :root { color-scheme: dark; }
+            body {
+                background-color: #16191d;
+                color: #e6e9ed;
+            }
+            a { color: #86c5ff; }
+            a:hover, a:focus { color: #b8deff; }
+            .text-muted, .abstract-body { color: #b5bec9; }
+
+            .navbar-default { background-color: #1f242a; }
+            .navbar-default, .navbar-default .navbar-collapse, .page-header {
+                border-color: #3c454f;
+            }
+            .navbar-default .navbar-brand,
+            .navbar-default .navbar-nav > li > a { color: #cbd3dc; }
+            .navbar-default .navbar-brand:hover,
+            .navbar-default .navbar-brand:focus,
+            .navbar-default .navbar-nav > li > a:hover,
+            .navbar-default .navbar-nav > li > a:focus { color: #fff; }
+            .navbar-default .navbar-toggle .icon-bar { background-color: #cbd3dc; }
+
+            .navbar-default .navbar-toggle, .btn-default {
+                color: #e6e9ed;
+                background-color: #262e37;
+                border-color: #657383;
+            }
+            .navbar-default .navbar-toggle:hover,
+            .navbar-default .navbar-toggle:focus,
+            .btn-default:hover, .btn-default:focus,
+            .btn-default:active, .btn-default:active:hover, .btn-default:active:focus {
+                color: #fff;
+                background-color: #384655;
+                border-color: #86c5ff;
+            }
+        }
     </style>
 </head>
 
